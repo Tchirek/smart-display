@@ -1,0 +1,21 @@
+# Markdown files are intentionally not published
+*.md
+*.markdown
+
+# Build output
+dist/
+**/bin/
+**/obj/
+*.user
+.vs/
+.idea/
+
+# Local diagnostics and test artifacts
+diag/
+
+# Local runtime files
+*.log
+*.tmp
+status.json
+baseline.json
+last-window-snapshot.json
